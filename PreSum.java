@@ -1,3 +1,4 @@
+
 import java.util.*;
 class PreSum{
     public static void main(String [] args){
